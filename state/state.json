@@ -229,6 +229,69 @@
    ],
    "espn_id": "401909330",
    "date": "2026-11-27"
+  },
+  "KXNBAGAME-26NOV28PHIHOU": {
+   "pregame": {
+    "PHI": 0.175,
+    "HOU": 0.825
+   },
+   "favorite": "HOU",
+   "fav_pregame": 0.825,
+   "entered": [],
+   "espn_id": "401910050",
+   "date": "2026-11-28"
+  },
+  "KXNBAGAME-26NOV28OKCMIL": {
+   "pregame": {
+    "OKC": 0.845,
+    "MIL": 0.155
+   },
+   "favorite": "OKC",
+   "fav_pregame": 0.845,
+   "entered": [
+    "late"
+   ],
+   "espn_id": "401910049",
+   "date": "2026-11-28"
+  },
+  "KXNBAGAME-26NOV28INDCHI": {
+   "pregame": {
+    "IND": 0.565,
+    "CHI": 0.435
+   },
+   "favorite": "",
+   "fav_pregame": 0.565,
+   "entered": [],
+   "espn_id": "401910048",
+   "date": "2026-11-28"
+  },
+  "KXNBAGAME-26NOV28BKNCHA": {
+   "pregame": {
+    "CHA": 0.705,
+    "BKN": 0.295
+   },
+   "favorite": "CHA",
+   "fav_pregame": 0.705,
+   "entered": [
+    "early"
+   ],
+   "espn_id": "401910047",
+   "date": "2026-11-28",
+   "lookup_tries": 1,
+   "pregame_source": "history"
+  },
+  "KXNBAGAME-26NOV28ORLWAS": {
+   "pregame": {
+    "WAS": 0.335,
+    "ORL": 0.665
+   },
+   "favorite": "",
+   "fav_pregame": 0.665,
+   "entered": [],
+   "espn_id": "401910046",
+   "date": "2026-11-28",
+   "lookup_tries": 1,
+   "pregame_source": "history"
   }
  },
  "open": [],
@@ -914,6 +977,50 @@
    "payout": 50.0,
    "pnl": 18.17,
    "closed_at": "2026-11-28T04:50:11+00:00"
+  },
+  {
+   "event": "KXNBAGAME-26NOV28BKNCHA",
+   "ticker": "KXNBAGAME-26NOV28BKNCHA-CHA",
+   "date": "2026-11-28",
+   "espn_id": "401910047",
+   "team": "CHA",
+   "opponent": "BKN",
+   "bucket": "early",
+   "pregame": 0.705,
+   "entry": 0.48,
+   "contracts": 50,
+   "fee": 0.88,
+   "cost": 24.88,
+   "period": 1,
+   "clock": "2:43",
+   "score": "CHA 18-27 BKN",
+   "opened_at": "2026-11-28T23:30:23+00:00",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -24.88,
+   "closed_at": "2026-11-29T01:38:47+00:00"
+  },
+  {
+   "event": "KXNBAGAME-26NOV28OKCMIL",
+   "ticker": "KXNBAGAME-26NOV28OKCMIL-OKC",
+   "date": "2026-11-28",
+   "espn_id": "401910049",
+   "team": "OKC",
+   "opponent": "MIL",
+   "bucket": "late",
+   "pregame": 0.845,
+   "entry": 0.68,
+   "contracts": 50,
+   "fee": 0.77,
+   "cost": 34.77,
+   "period": 3,
+   "clock": "3:51",
+   "score": "OKC 79-82 MIL",
+   "opened_at": "2026-11-29T02:36:25+00:00",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -34.77,
+   "closed_at": "2026-11-29T03:18:34+00:00"
   }
  ],
  "last_summary": "Sun Nov 15"
