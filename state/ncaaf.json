@@ -177,34 +177,38 @@
   },
   "KXNCAAFGAME-26NOV28ORSTFRES": {
    "pregame": {
-    "ORST": 0.475,
-    "FRES": 0.535
+    "ORST": 0.505,
+    "FRES": 0.495
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.505,
    "entered": [],
    "espn_id": "401860927",
    "date": "2026-11-28"
   },
   "KXNCAAFGAME-26NOV28TXSTUSU": {
    "pregame": {
-    "USU": 0.275,
-    "TXST": 0.735
+    "USU": 0.295,
+    "TXST": 0.715
    },
-   "favorite": null,
-   "fav_pregame": null,
-   "entered": [],
+   "favorite": "TXST",
+   "fav_pregame": 0.715,
+   "entered": [
+    "late"
+   ],
    "espn_id": "401860928",
    "date": "2026-11-28"
   },
   "KXNCAAFGAME-26NOV28AUBALA": {
    "pregame": {
-    "AUB": 0.165,
-    "ALA": 0.835
+    "AUB": 0.175,
+    "ALA": 0.825
    },
-   "favorite": null,
-   "fav_pregame": null,
-   "entered": [],
+   "favorite": "ALA",
+   "fav_pregame": 0.825,
+   "entered": [
+    "early"
+   ],
    "espn_id": "401856757",
    "date": "2026-11-28"
   },
@@ -213,19 +217,21 @@
     "WASH": 0.175,
     "ORE": 0.825
    },
-   "favorite": null,
-   "fav_pregame": null,
-   "entered": [],
+   "favorite": "ORE",
+   "fav_pregame": 0.825,
+   "entered": [
+    "late"
+   ],
    "espn_id": "401858541",
    "date": "2026-11-28"
   },
   "KXNCAAFGAME-26NOV28TENNVAN": {
    "pregame": {
-    "VAN": 0.165,
-    "TENN": 0.835
+    "VAN": 0.155,
+    "TENN": 0.845
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "TENN",
+   "fav_pregame": 0.845,
    "entered": [],
    "espn_id": "401856765",
    "date": "2026-11-28"
@@ -235,8 +241,8 @@
     "WSU": 0.605,
     "SDSU": 0.395
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.605,
    "entered": [],
    "espn_id": "401860929",
    "date": "2026-11-28"
@@ -246,9 +252,11 @@
     "CSU": 0.075,
     "BOIS": 0.925
    },
-   "favorite": null,
-   "fav_pregame": null,
-   "entered": [],
+   "favorite": "BOIS",
+   "fav_pregame": 0.925,
+   "entered": [
+    "early"
+   ],
    "espn_id": "401860926",
    "date": "2026-11-28"
   },
@@ -303,8 +311,8 @@
     "ASU": 0.255,
     "ARIZ": 0.745
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "ARIZ",
+   "fav_pregame": 0.745,
    "entered": [],
    "espn_id": "401856873",
    "date": "2026-11-28"
@@ -344,11 +352,11 @@
   },
   "KXNCAAFGAME-26NOV28NEVUNLV": {
    "pregame": {
-    "UNLV": 0.635,
-    "NEV": 0.365
+    "UNLV": 0.615,
+    "NEV": 0.385
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.615,
    "entered": [],
    "espn_id": "401864548",
    "date": "2026-11-28"
@@ -505,8 +513,8 @@
     "PUR": 0.055,
     "IU": 0.945
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "IU",
+   "fav_pregame": 0.945,
    "entered": [],
    "espn_id": "401858538",
    "date": "2026-11-28"
@@ -551,11 +559,13 @@
   "KXNCAAFGAME-26NOV28PITTCAL": {
    "pregame": {
     "PITT": 0.765,
-    "CAL": 0.245
+    "CAL": 0.225
    },
-   "favorite": null,
-   "fav_pregame": null,
-   "entered": [],
+   "favorite": "PITT",
+   "fav_pregame": 0.765,
+   "entered": [
+    "early"
+   ],
    "espn_id": "401858315",
    "date": "2026-11-28"
   },
@@ -594,22 +604,22 @@
   },
   "KXNCAAFGAME-26NOV28KUOKST": {
    "pregame": {
-    "OKST": 0.665,
-    "KU": 0.335
+    "OKST": 0.675,
+    "KU": 0.325
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.675,
    "entered": [],
    "espn_id": "401856877",
    "date": "2026-11-28"
   },
   "KXNCAAFGAME-26NOV28BAYHOU": {
    "pregame": {
-    "HOU": 0.595,
-    "BAY": 0.405
+    "HOU": 0.615,
+    "BAY": 0.385
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.615,
    "entered": [],
    "espn_id": "401856874",
    "date": "2026-11-28"
@@ -711,7 +721,9 @@
    },
    "favorite": "USF",
    "fav_pregame": 0.705,
-   "entered": [],
+   "entered": [
+    "late"
+   ],
    "espn_id": "401862839",
    "date": "2026-11-28"
   },
@@ -762,84 +774,66 @@
  },
  "open": [
   {
-   "event": "KXNCAAFGAME-26NOV28LIBMOSU",
-   "ticker": "KXNCAAFGAME-26NOV28LIBMOSU-LIB",
+   "event": "KXNCAAFGAME-26NOV28PITTCAL",
+   "ticker": "KXNCAAFGAME-26NOV28PITTCAL-PITT",
    "date": "2026-11-28",
-   "espn_id": "401871063",
-   "team": "LIB",
-   "opponent": "MOST",
+   "espn_id": "401858315",
+   "team": "PITT",
+   "opponent": "CAL",
    "bucket": "early",
-   "pregame": 0.895,
-   "entry": 0.74,
+   "pregame": 0.765,
+   "entry": 0.58,
    "contracts": 50,
-   "fee": 0.68,
-   "cost": 37.68,
+   "fee": 0.86,
+   "cost": 29.86,
    "period": 1,
-   "clock": "8:52",
-   "score": "LIB 0-7 MOST",
-   "opened_at": "2026-11-28T19:18:18+00:00"
+   "clock": "7:56",
+   "score": "PITT 0-3 CAL",
+   "opened_at": "2026-11-29T00:50:15+00:00"
   },
   {
-   "event": "KXNCAAFGAME-26NOV28PSUMD",
-   "ticker": "KXNCAAFGAME-26NOV28PSUMD-PSU",
+   "event": "KXNCAAFGAME-26NOV28AUBALA",
+   "ticker": "KXNCAAFGAME-26NOV28AUBALA-ALA",
    "date": "2026-11-28",
-   "espn_id": "401858539",
-   "team": "PSU",
-   "opponent": "MD",
+   "espn_id": "401856757",
+   "team": "ALA",
+   "opponent": "AUB",
    "bucket": "early",
-   "pregame": 0.755,
-   "entry": 0.59,
+   "pregame": 0.825,
+   "entry": 0.65,
    "contracts": 50,
-   "fee": 0.85,
-   "cost": 30.35,
+   "fee": 0.8,
+   "cost": 33.3,
    "period": 1,
-   "clock": "11:32",
-   "score": "PSU 0-7 MD",
-   "opened_at": "2026-11-28T20:47:23+00:00"
+   "clock": "9:40",
+   "score": "ALA 0-7 AUB",
+   "opened_at": "2026-11-29T00:59:49+00:00"
   },
   {
-   "event": "KXNCAAFGAME-26NOV28SCARCLEM",
-   "ticker": "KXNCAAFGAME-26NOV28SCARCLEM-SCAR",
+   "event": "KXNCAAFGAME-26NOV28WASHORE",
+   "ticker": "KXNCAAFGAME-26NOV28WASHORE-ORE",
    "date": "2026-11-28",
-   "espn_id": "401856764",
-   "team": "SC",
-   "opponent": "CLEM",
+   "espn_id": "401858541",
+   "team": "ORE",
+   "opponent": "WASH",
    "bucket": "late",
-   "pregame": 0.725,
-   "entry": 0.52,
+   "pregame": 0.825,
+   "entry": 0.67,
    "contracts": 50,
-   "fee": 0.88,
-   "cost": 26.88,
+   "fee": 0.78,
+   "cost": 34.28,
    "period": 2,
-   "clock": "13:04",
-   "score": "SC 0-0 CLEM",
-   "opened_at": "2026-11-28T20:51:55+00:00"
+   "clock": "12:31",
+   "score": "ORE 3-9 WASH",
+   "opened_at": "2026-11-29T01:36:05+00:00"
   },
   {
-   "event": "KXNCAAFGAME-26NOV28DUKEWAKE",
-   "ticker": "KXNCAAFGAME-26NOV28DUKEWAKE-WAKE",
+   "event": "KXNCAAFGAME-26NOV28TXSTUSU",
+   "ticker": "KXNCAAFGAME-26NOV28TXSTUSU-TXST",
    "date": "2026-11-28",
-   "espn_id": "401858312",
-   "team": "WAKE",
-   "opponent": "DUKE",
-   "bucket": "late",
-   "pregame": 0.855,
-   "entry": 0.7,
-   "contracts": 50,
-   "fee": 0.74,
-   "cost": 35.74,
-   "period": 2,
-   "clock": "13:35",
-   "score": "WAKE 0-6 DUKE",
-   "opened_at": "2026-11-28T21:19:35+00:00"
-  },
-  {
-   "event": "KXNCAAFGAME-26NOV28SMUSTAN",
-   "ticker": "KXNCAAFGAME-26NOV28SMUSTAN-SMU",
-   "date": "2026-11-28",
-   "espn_id": "401858316",
-   "team": "SMU",
-   "opponent": "STAN",
+   "espn_id": "401860928",
+   "team": "TXST",
+   "opponent": "USU",
    "bucket": "late",
    "pregame": 0.715,
    "entry": 0.56,
@@ -847,9 +841,9 @@
    "fee": 0.87,
    "cost": 28.87,
    "period": 2,
-   "clock": "9:52",
-   "score": "SMU 10-13 STAN",
-   "opened_at": "2026-11-28T21:22:37+00:00"
+   "clock": "3:14",
+   "score": "TXST 3-3 USU",
+   "opened_at": "2026-11-29T03:59:05+00:00"
   }
  ],
  "closed": [
@@ -1380,6 +1374,160 @@
    "payout": 50.0,
    "pnl": 13.77,
    "closed_at": "2026-11-28T20:00:35+00:00"
+  },
+  {
+   "event": "KXNCAAFGAME-26NOV28LIBMOSU",
+   "ticker": "KXNCAAFGAME-26NOV28LIBMOSU-LIB",
+   "date": "2026-11-28",
+   "espn_id": "401871063",
+   "team": "LIB",
+   "opponent": "MOST",
+   "bucket": "early",
+   "pregame": 0.895,
+   "entry": 0.74,
+   "contracts": 50,
+   "fee": 0.68,
+   "cost": 37.68,
+   "period": 1,
+   "clock": "8:52",
+   "score": "LIB 0-7 MOST",
+   "opened_at": "2026-11-28T19:18:18+00:00",
+   "won": true,
+   "payout": 50.0,
+   "pnl": 12.32,
+   "closed_at": "2026-11-28T22:21:39+00:00"
+  },
+  {
+   "event": "KXNCAAFGAME-26NOV28SCARCLEM",
+   "ticker": "KXNCAAFGAME-26NOV28SCARCLEM-SCAR",
+   "date": "2026-11-28",
+   "espn_id": "401856764",
+   "team": "SC",
+   "opponent": "CLEM",
+   "bucket": "late",
+   "pregame": 0.725,
+   "entry": 0.52,
+   "contracts": 50,
+   "fee": 0.88,
+   "cost": 26.88,
+   "period": 2,
+   "clock": "13:04",
+   "score": "SC 0-0 CLEM",
+   "opened_at": "2026-11-28T20:51:55+00:00",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -26.88,
+   "closed_at": "2026-11-28T23:45:45+00:00"
+  },
+  {
+   "event": "KXNCAAFGAME-26NOV28DUKEWAKE",
+   "ticker": "KXNCAAFGAME-26NOV28DUKEWAKE-WAKE",
+   "date": "2026-11-28",
+   "espn_id": "401858312",
+   "team": "WAKE",
+   "opponent": "DUKE",
+   "bucket": "late",
+   "pregame": 0.855,
+   "entry": 0.7,
+   "contracts": 50,
+   "fee": 0.74,
+   "cost": 35.74,
+   "period": 2,
+   "clock": "13:35",
+   "score": "WAKE 0-6 DUKE",
+   "opened_at": "2026-11-28T21:19:35+00:00",
+   "won": true,
+   "payout": 50.0,
+   "pnl": 14.26,
+   "closed_at": "2026-11-28T23:51:48+00:00"
+  },
+  {
+   "event": "KXNCAAFGAME-26NOV28TULNUSF",
+   "ticker": "KXNCAAFGAME-26NOV28TULNUSF-USF",
+   "date": "2026-11-28",
+   "espn_id": "401862839",
+   "team": "USF",
+   "opponent": "TULN",
+   "bucket": "late",
+   "pregame": 0.705,
+   "entry": 0.53,
+   "contracts": 50,
+   "fee": 0.88,
+   "cost": 27.38,
+   "period": 3,
+   "clock": "12:10",
+   "score": "USF 17-17 TULN",
+   "opened_at": "2026-11-28T22:37:16+00:00",
+   "won": true,
+   "payout": 50.0,
+   "pnl": 22.62,
+   "closed_at": "2026-11-28T23:58:23+00:00"
+  },
+  {
+   "event": "KXNCAAFGAME-26NOV28PSUMD",
+   "ticker": "KXNCAAFGAME-26NOV28PSUMD-PSU",
+   "date": "2026-11-28",
+   "espn_id": "401858539",
+   "team": "PSU",
+   "opponent": "MD",
+   "bucket": "early",
+   "pregame": 0.755,
+   "entry": 0.59,
+   "contracts": 50,
+   "fee": 0.85,
+   "cost": 30.35,
+   "period": 1,
+   "clock": "11:32",
+   "score": "PSU 0-7 MD",
+   "opened_at": "2026-11-28T20:47:23+00:00",
+   "won": true,
+   "payout": 50.0,
+   "pnl": 19.65,
+   "closed_at": "2026-11-28T23:59:24+00:00"
+  },
+  {
+   "event": "KXNCAAFGAME-26NOV28SMUSTAN",
+   "ticker": "KXNCAAFGAME-26NOV28SMUSTAN-SMU",
+   "date": "2026-11-28",
+   "espn_id": "401858316",
+   "team": "SMU",
+   "opponent": "STAN",
+   "bucket": "late",
+   "pregame": 0.715,
+   "entry": 0.56,
+   "contracts": 50,
+   "fee": 0.87,
+   "cost": 28.87,
+   "period": 2,
+   "clock": "9:52",
+   "score": "SMU 10-13 STAN",
+   "opened_at": "2026-11-28T21:22:37+00:00",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -28.87,
+   "closed_at": "2026-11-29T00:02:26+00:00"
+  },
+  {
+   "event": "KXNCAAFGAME-26NOV28BSUCSU",
+   "ticker": "KXNCAAFGAME-26NOV28BSUCSU-BSU",
+   "date": "2026-11-28",
+   "espn_id": "401860926",
+   "team": "BOIS",
+   "opponent": "CSU",
+   "bucket": "early",
+   "pregame": 0.925,
+   "entry": 0.77,
+   "contracts": 50,
+   "fee": 0.62,
+   "cost": 39.12,
+   "period": 1,
+   "clock": "8:03",
+   "score": "BOIS 0-7 CSU",
+   "opened_at": "2026-11-28T23:20:04+00:00",
+   "won": true,
+   "payout": 50.0,
+   "pnl": 10.88,
+   "closed_at": "2026-11-29T02:35:30+00:00"
   }
  ]
 }
