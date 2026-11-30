@@ -189,6 +189,95 @@
    "date": "2026-11-28",
    "lookup_tries": 1,
    "pregame_source": "history"
+  },
+  "KXNBAGAME-26NOV29LACGSW": {
+   "pregame": {
+    "LAC": 0.435,
+    "GSW": 0.575
+   },
+   "favorite": "",
+   "fav_pregame": 0.575,
+   "entered": [],
+   "espn_id": "401910059",
+   "date": "2026-11-29"
+  },
+  "KXNBAGAME-26NOV29NOPPOR": {
+   "pregame": {
+    "POR": 0.825,
+    "NOP": 0.175
+   },
+   "favorite": "POR",
+   "fav_pregame": 0.825,
+   "entered": [
+    "early"
+   ],
+   "espn_id": "401910058",
+   "date": "2026-11-29",
+   "lookup_tries": 1,
+   "pregame_source": "history"
+  },
+  "KXNBAGAME-26NOV29DENTOR": {
+   "pregame": {
+    "TOR": 0.435,
+    "DEN": 0.565
+   },
+   "favorite": "",
+   "fav_pregame": 0.565,
+   "entered": [],
+   "espn_id": "401910057",
+   "date": "2026-11-29",
+   "lookup_tries": 1,
+   "pregame_source": "history"
+  },
+  "KXNBAGAME-26NOV29ATLNYK": {
+   "pregame": {
+    "NYK": 0.645,
+    "ATL": 0.355
+   },
+   "favorite": "",
+   "fav_pregame": 0.645,
+   "entered": [],
+   "espn_id": "401910056",
+   "date": "2026-11-29",
+   "lookup_tries": 1,
+   "pregame_source": "history"
+  },
+  "KXNBAGAME-26NOV29ORLDET": {
+   "pregame": {
+    "ORL": 0.4,
+    "DET": 0.595
+   },
+   "favorite": "",
+   "fav_pregame": 0.595,
+   "entered": [],
+   "espn_id": "401910055",
+   "date": "2026-11-29",
+   "lookup_tries": 1,
+   "pregame_source": "history"
+  },
+  "KXNBAGAME-26NOV29PHXUTA": {
+   "pregame": {
+    "UTA": 0.365,
+    "PHX": 0.63
+   },
+   "favorite": "",
+   "fav_pregame": 0.63,
+   "entered": [],
+   "espn_id": "401910053",
+   "date": "2026-11-29",
+   "lookup_tries": 1,
+   "pregame_source": "history"
+  },
+  "KXNBAGAME-26NOV29MINSAC": {
+   "pregame": {
+    "SAC": 0.235,
+    "MIN": 0.765
+   },
+   "favorite": "MIN",
+   "fav_pregame": 0.765,
+   "entered": [],
+   "espn_id": "401910060",
+   "date": "2026-11-29"
   }
  },
  "open": [],
@@ -918,6 +1007,28 @@
    "payout": 0.0,
    "pnl": -34.77,
    "closed_at": "2026-11-29T03:18:34+00:00"
+  },
+  {
+   "event": "KXNBAGAME-26NOV29NOPPOR",
+   "ticker": "KXNBAGAME-26NOV29NOPPOR-POR",
+   "date": "2026-11-29",
+   "espn_id": "401910058",
+   "team": "POR",
+   "opponent": "NOP",
+   "bucket": "early",
+   "pregame": 0.825,
+   "entry": 0.67,
+   "contracts": 50,
+   "fee": 0.78,
+   "cost": 34.28,
+   "period": 2,
+   "clock": "11.8",
+   "score": "POR 50-52 NOP",
+   "opened_at": "2026-11-30T00:19:02+00:00",
+   "won": true,
+   "payout": 50.0,
+   "pnl": 15.72,
+   "closed_at": "2026-11-30T01:53:27+00:00"
   }
  ],
  "last_summary": "Sun Nov 15"
