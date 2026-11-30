@@ -1,18 +1,5 @@
 {
  "games": {
-  "KXNCAAFGAME-26NOV26TCUTTU": {
-   "pregame": {
-    "TTU": 0.835,
-    "TCU": 0.165
-   },
-   "favorite": "TTU",
-   "fav_pregame": 0.835,
-   "entered": [
-    "early"
-   ],
-   "espn_id": "401856879",
-   "date": "2026-11-26"
-  },
   "KXNCAAFGAME-26NOV27WVUUTAH": {
    "pregame": {
     "WVU": 0.065,
