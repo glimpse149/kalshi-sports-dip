@@ -169,6 +169,94 @@
    },
    "espn_id": "401910060",
    "date": "2026-11-29"
+  },
+  "KXNBAGAME-26DEC01MINPOR": {
+   "pregame": {
+    "POR": 0.56,
+    "MIN": 0.44
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910074",
+   "date": "2026-12-01"
+  },
+  "KXNBAGAME-26DEC01TORHOU": {
+   "pregame": {
+    "TOR": 0.33,
+    "HOU": 0.67
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910072",
+   "date": "2026-12-01"
+  },
+  "KXNBAGAME-26DEC01UTAGSW": {
+   "pregame": {
+    "UTA": 0.365,
+    "GSW": 0.64
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910075",
+   "date": "2026-12-01"
+  },
+  "KXNBAGAME-26DEC01LACPHX": {
+   "pregame": {
+    "PHX": 0.695,
+    "LAC": 0.305
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910073",
+   "date": "2026-12-01"
+  },
+  "KXNBAGAME-26DEC01ATLMIA": {
+   "pregame": {
+    "MIA": 0.605,
+    "ATL": 0.395
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910070",
+   "date": "2026-12-01"
+  },
+  "KXNBAGAME-26DEC01MEMPHI": {
+   "pregame": {
+    "PHI": 0.615,
+    "MEM": 0.385
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910069",
+   "date": "2026-12-01"
+  },
+  "KXNBAGAME-26DEC01NYKCHI": {
+   "pregame": {
+    "NYK": 0.735,
+    "CHI": 0.265
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910071",
+   "date": "2026-12-01"
+  },
+  "KXNBAGAME-26DEC01INDCLE": {
+   "pregame": {
+    "IND": 0.415,
+    "CLE": 0.585
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910068",
+   "date": "2026-12-01"
   }
  },
  "open": [],
