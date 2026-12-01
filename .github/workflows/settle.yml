@@ -1,10 +1,6 @@
 name: settle + daily summary
 
 on:
-  schedule:
-    # main trigger: cron-job.org at 7:00am ET. Backup only (GitHub may run it late);
-    # it sends a second summary only if it settles something new.
-    - cron: "13 13 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -36,8 +32,4 @@ jobs:
         run: |
           git config user.name "dip-bot"
           git config user.email "dip-bot@users.noreply.github.com"
-          git add state data
-          git diff --cached --quiet && exit 0
-          git commit -m "settle $(date -u +%F)"
-          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep $((RANDOM % 10 + 5)); done
-          exit 1
+          python -m bot.save "settle $(date -u +%F)"
