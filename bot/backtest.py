@@ -262,7 +262,7 @@ def simulate(g: dict, dip: float, early_periods: int = 2, contracts: int = confi
             continue
         if ask < min_entry or ask - bid > max_spread:
             continue
-        if ask <= target:
+        if round(ask, 4) <= round(target, 4):
             fee = strategy.taker_fee(contracts, ask)
             cost = round(ask * contracts + fee, 2)
             won = g["winner"] == g["fav"]

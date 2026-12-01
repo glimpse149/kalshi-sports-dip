@@ -24,7 +24,7 @@ ET = ZoneInfo("America/New_York")
 SUMMARY_STATE = ROOT / "state" / "summary.json"
 FIELDS = ["date", "team", "opponent", "bucket", "pregame", "entry", "contracts", "fee",
           "cost", "period", "clock", "score", "won", "payout", "pnl", "opened_at", "closed_at", "ticker"]
-EARLY_LABEL = {"nba": "Q1–Q2", "ncaaf": "Q1"}
+Q1_FIELDS = ["variant", "lot"] + FIELDS
 
 
 def state_path(sport: str) -> Path:
@@ -32,13 +32,15 @@ def state_path(sport: str) -> Path:
     return ROOT / "state" / ("state.json" if sport == "nba" else f"{sport}.json")
 
 
-def trades_path(sport: str) -> Path:
+def trades_path(sport: str, variant: str = "old") -> Path:
+    if variant != "old":                       # Q1 versions (from Nov 30 2026)
+        return ROOT / "data" / f"trades_{sport}_q1.csv"
     return ROOT / "data" / ("trades.csv" if sport == "nba" else f"trades_{sport}.csv")
 
 
 def load(sport: str) -> dict:
     p = state_path(sport)
-    return json.loads(p.read_text()) if p.exists() else strategy.new_state()
+    return strategy.migrate(json.loads(p.read_text())) if p.exists() else strategy.new_state()
 
 
 def save(sport: str, state: dict) -> None:
@@ -48,16 +50,18 @@ def save(sport: str, state: dict) -> None:
 
 
 def append_trades(sport: str, rows: list[dict]) -> None:
-    if not rows:
-        return
-    p = trades_path(sport)
-    p.parent.mkdir(parents=True, exist_ok=True)
-    new = not p.exists()
-    with p.open("a", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
-        if new:
-            w.writeheader()
-        w.writerows(rows)
+    for old in (True, False):
+        part = [r for r in rows if (r.get("variant", "old") == "old") == old]
+        if not part:
+            continue
+        p = trades_path(sport, "old" if old else "q1")
+        p.parent.mkdir(parents=True, exist_ok=True)
+        new = not p.exists()
+        with p.open("a", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=FIELDS if old else Q1_FIELDS, extrasaction="ignore")
+            if new:
+                w.writeheader()
+            w.writerows(part)
 
 
 def et_today() -> date:
@@ -132,12 +136,13 @@ def live(sport_key: str = "nba") -> None:
             time.sleep(config.POLL_SECONDS)
             continue
 
-        for p in strategy.step(state, markets, games, pregame_lookup=lookup,
-                               early_periods=sp["live_early_periods"]):
-            print("ENTRY", p)
-            notify.send(notify.entry_msg(p, sp))
-        for p in settle_open(sport_key, state, s):
-            notify.send(notify.settle_msg(p, sp))
+        new = strategy.step(state, markets, games, pregame_lookup=lookup,
+                            quarter_minutes=sp["quarter_minutes"])
+        for group in notify.group_by_event(new):
+            print("ENTRY", group)
+            notify.send(notify.entry_msg(group, sp))
+        for group in notify.group_by_event(settle_open(sport_key, state, s)):
+            notify.send(notify.settle_msg(group, sp))
         save(sport_key, state)
 
         if not games:
@@ -165,14 +170,16 @@ def settle_cmd() -> None:
     s = requests.Session()
     cutoff = (datetime.now(timezone.utc) - timedelta(hours=20)).isoformat()
     label = (et_today() - timedelta(days=1)).strftime("%a %b %-d")
-    sections, any_new = [], False
+    sections, states, any_new = [], [], False
     for key in LIVE_SPORTS:
         state = load(key)
         newly = settle_open(key, state, s)
         any_new = any_new or bool(newly)
         recent = [p for p in state["closed"] if p.get("closed_at", "") >= cutoff]
-        sections.append(notify.summary_section(state, recent, SPORTS[key], EARLY_LABEL.get(key, "strategy")))
+        sections.append(notify.summary_section(state, recent, SPORTS[key]))
+        states.append(state)
         save(key, state)
+    sections.append(notify.combined_section(states))
 
     meta = json.loads(SUMMARY_STATE.read_text()) if SUMMARY_STATE.exists() else {}
     # two settle runs can fire (cron-job.org + GitHub backup); only one summary per day,

@@ -1,7 +1,18 @@
 # kalshi-sports-dip
 
-Sports covered (paper): **NBA** (buys dips in Q1–Q2) and **college football FBS** (buys dips in Q1 only).
-See `data/backtest/` for the per-sport backtests behind those choices.
+Sports covered (paper): **NBA** and **college football FBS**, buying dips **in the 1st quarter only** (since Nov 30, 2026).
+Four versions run side by side on the same games, each with its own paper balance
+(`bot/config.py` → `VARIANTS`); all need a 70¢+ pre-game favorite and hold to the end:
+
+| Version | Rule |
+|---|---|
+| A | buy 50 when the favorite is 15¢+ below its pre-game price |
+| B | buy 50 at a 20¢+ dip |
+| C | 15¢ dip, but only in the first half of Q1 |
+| D | like A, plus 50 more if it reaches a 25¢ dip in Q1 |
+
+Trades: `data/trades_nba_q1.csv`, `data/trades_ncaaf_q1.csv` (older Q1–Q2 trades stay in `data/trades.csv` / `trades_ncaaf.csv`).
+Why: `data/backtest/q1_variations.md` (run `python -m bot.q1lab`).
 
 Paper-trading bot that tests one question on Kalshi NBA game markets:
 

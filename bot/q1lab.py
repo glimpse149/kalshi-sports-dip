@@ -45,7 +45,7 @@ def entry(g: dict, dip: float, window: str = "q1") -> tuple[int, float] | None:
             continue
         if ask < config.MIN_ENTRY_PRICE or ask - bid > config.MAX_SPREAD:
             continue
-        if ask <= g["fav_pre"] - dip:
+        if strategy.dipped(ask, g["fav_pre"], dip):
             return ts, ask
     return None
 
@@ -72,7 +72,7 @@ def run(g: dict, dip: float = 0.15, window: str = "q1", exit: str = "hold", arg:
     lots = [(ts0, px)]
     if add_dip is not None:                  # scale in: second lot at a deeper Q1 dip
         for ts, bid, ask in ticks(g):
-            if ts0 < ts < q1_end(g) and ask - bid <= config.MAX_SPREAD and ask <= g["fav_pre"] - add_dip:
+            if ts0 < ts < q1_end(g) and ask - bid <= config.MAX_SPREAD and strategy.dipped(ask, g["fav_pre"], add_dip):
                 lots.append((ts, ask))
                 break
     cost = sum(buy_cost(p) for _, p in lots)

@@ -12,7 +12,7 @@ SPORTS = {
         "params": {},
         "early_periods": 2,          # quarters: Q1-Q2
         "season_start": "2026-10-20",
-        "live": True, "live_early_periods": 2, "emoji": "🏀",
+        "live": True, "live_early_periods": 2, "emoji": "🏀", "quarter_minutes": 12,
     },
     "ncaamb": {
         "name": "College basketball (men)",
@@ -38,7 +38,7 @@ SPORTS = {
         "early_periods": 2,
         "season_start": "2026-08-28",
         # backtest: Q1 dips +$245.83 (46 trades), Q2 dips lost -> live rule buys Q1 only
-        "live": True, "live_early_periods": 1, "emoji": "🏈",
+        "live": True, "live_early_periods": 1, "emoji": "🏈", "quarter_minutes": 15,
     },
     "nhl": {
         "name": "NHL",
