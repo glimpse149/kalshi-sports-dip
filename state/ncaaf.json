@@ -7,7 +7,9 @@
    },
    "favorite": "UTA",
    "fav_pregame": 0.935,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401856880",
    "date": "2026-11-27"
   },
@@ -18,7 +20,9 @@
    },
    "favorite": "WIS",
    "fav_pregame": 0.755,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401858544",
    "date": "2026-11-27"
   },
@@ -29,7 +33,9 @@
    },
    "favorite": "TEX",
    "fav_pregame": 0.775,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401856756",
    "date": "2026-11-27"
   },
@@ -40,9 +46,9 @@
    },
    "favorite": "UNM",
    "fav_pregame": 0.715,
-   "entered": [
-    "early"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401864546",
    "date": "2026-11-27"
   },
@@ -53,7 +59,9 @@
    },
    "favorite": "FLA",
    "fav_pregame": 0.705,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401856759",
    "date": "2026-11-27"
   },
@@ -64,7 +72,9 @@
    },
    "favorite": "NDSU",
    "fav_pregame": 0.785,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401864549",
    "date": "2026-11-27"
   },
@@ -75,7 +85,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.595,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401869930",
    "date": "2026-11-27"
   },
@@ -86,7 +98,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.515,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401862840",
    "date": "2026-11-27"
   },
@@ -97,9 +111,9 @@
    },
    "favorite": "MEM",
    "fav_pregame": 0.905,
-   "entered": [
-    "late"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401862838",
    "date": "2026-11-27"
   },
@@ -110,7 +124,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.625,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401866473",
    "date": "2026-11-27"
   },
@@ -121,9 +137,9 @@
    },
    "favorite": "BUFF",
    "fav_pregame": 0.725,
-   "entered": [
-    "late"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401866472",
    "date": "2026-11-27"
   },
@@ -134,7 +150,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.635,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401858536",
    "date": "2026-11-27"
   },
@@ -145,9 +163,9 @@
    },
    "favorite": "MISS",
    "fav_pregame": 0.885,
-   "entered": [
-    "late"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401856762",
    "date": "2026-11-27"
   },
@@ -158,7 +176,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.645,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401858537",
    "date": "2026-11-28"
   },
@@ -169,7 +189,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.505,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401860927",
    "date": "2026-11-28"
   },
@@ -180,9 +202,9 @@
    },
    "favorite": "TXST",
    "fav_pregame": 0.715,
-   "entered": [
-    "late"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401860928",
    "date": "2026-11-28"
   },
@@ -193,9 +215,9 @@
    },
    "favorite": "ALA",
    "fav_pregame": 0.825,
-   "entered": [
-    "early"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401856757",
    "date": "2026-11-28"
   },
@@ -206,9 +228,9 @@
    },
    "favorite": "ORE",
    "fav_pregame": 0.825,
-   "entered": [
-    "late"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401858541",
    "date": "2026-11-28"
   },
@@ -219,7 +241,9 @@
    },
    "favorite": "TENN",
    "fav_pregame": 0.845,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401856765",
    "date": "2026-11-28"
   },
@@ -230,7 +254,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.605,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401860929",
    "date": "2026-11-28"
   },
@@ -241,9 +267,9 @@
    },
    "favorite": "BOIS",
    "fav_pregame": 0.925,
-   "entered": [
-    "early"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401860926",
    "date": "2026-11-28"
   },
@@ -254,9 +280,9 @@
    },
    "favorite": "SC",
    "fav_pregame": 0.725,
-   "entered": [
-    "late"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401856764",
    "date": "2026-11-28"
   },
@@ -267,7 +293,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.665,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401864550",
    "date": "2026-11-28"
   },
@@ -278,7 +306,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.625,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401858543",
    "date": "2026-11-28"
   },
@@ -289,7 +319,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.625,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401871103",
    "date": "2026-11-28"
   },
@@ -300,7 +332,9 @@
    },
    "favorite": "ARIZ",
    "fav_pregame": 0.745,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401856873",
    "date": "2026-11-28"
   },
@@ -311,7 +345,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.665,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401858313",
    "date": "2026-11-28"
   },
@@ -322,7 +358,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.525,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401858317",
    "date": "2026-11-28"
   },
@@ -333,9 +371,9 @@
    },
    "favorite": "HAW",
    "fav_pregame": 0.835,
-   "entered": [
-    "early"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401864547",
    "date": "2026-11-28"
   },
@@ -346,7 +384,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.615,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401864548",
    "date": "2026-11-28"
   },
@@ -357,7 +397,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.58,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401871062",
    "date": "2026-11-28"
   },
@@ -368,7 +410,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.625,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401869939",
    "date": "2026-11-28"
   },
@@ -379,7 +423,9 @@
    },
    "favorite": "FIU",
    "fav_pregame": 0.835,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401871082",
    "date": "2026-11-28"
   },
@@ -390,9 +436,9 @@
    },
    "favorite": "LIB",
    "fav_pregame": 0.895,
-   "entered": [
-    "early"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401871063",
    "date": "2026-11-28"
   },
@@ -403,7 +449,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.625,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401871083",
    "date": "2026-11-28"
   },
@@ -414,7 +462,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.615,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401870804",
    "date": "2026-11-28"
   },
@@ -425,7 +475,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.505,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401869954",
    "date": "2026-11-28"
   },
@@ -436,7 +488,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.69,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401871102",
    "date": "2026-11-28"
   },
@@ -447,7 +501,9 @@
    },
    "favorite": "JMU",
    "fav_pregame": 0.885,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401869947",
    "date": "2026-11-28"
   },
@@ -458,7 +514,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.635,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401869959",
    "date": "2026-11-28"
   },
@@ -469,7 +527,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.615,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401861969",
    "date": "2026-11-28"
   },
@@ -480,7 +540,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.545,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401858542",
    "date": "2026-11-28"
   },
@@ -491,9 +553,9 @@
    },
    "favorite": "PSU",
    "fav_pregame": 0.755,
-   "entered": [
-    "early"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401858539",
    "date": "2026-11-28"
   },
@@ -504,7 +566,9 @@
    },
    "favorite": "IU",
    "fav_pregame": 0.945,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401858538",
    "date": "2026-11-28"
   },
@@ -515,7 +579,9 @@
    },
    "favorite": "ND",
    "fav_pregame": 0.955,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401858314",
    "date": "2026-11-28"
   },
@@ -526,9 +592,9 @@
    },
    "favorite": "SMU",
    "fav_pregame": 0.715,
-   "entered": [
-    "late"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401858316",
    "date": "2026-11-28"
   },
@@ -539,9 +605,9 @@
    },
    "favorite": "WAKE",
    "fav_pregame": 0.855,
-   "entered": [
-    "late"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401858312",
    "date": "2026-11-28"
   },
@@ -552,9 +618,9 @@
    },
    "favorite": "PITT",
    "fav_pregame": 0.765,
-   "entered": [
-    "early"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401858315",
    "date": "2026-11-28"
   },
@@ -565,7 +631,9 @@
    },
    "favorite": "MIA",
    "fav_pregame": 0.955,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401858311",
    "date": "2026-11-28"
   },
@@ -576,7 +644,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.685,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401856878",
    "date": "2026-11-28"
   },
@@ -587,7 +657,9 @@
    },
    "favorite": "BYU",
    "fav_pregame": 0.875,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401856876",
    "date": "2026-11-28"
   },
@@ -598,7 +670,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.675,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401856877",
    "date": "2026-11-28"
   },
@@ -609,7 +683,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.615,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401856874",
    "date": "2026-11-28"
   },
@@ -620,7 +696,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.555,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401856875",
    "date": "2026-11-28"
   },
@@ -631,7 +709,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.505,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401856763",
    "date": "2026-11-28"
   },
@@ -642,7 +722,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.575,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401856761",
    "date": "2026-11-28"
   },
@@ -653,7 +735,9 @@
    },
    "favorite": "UGA",
    "fav_pregame": 0.985,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401856760",
    "date": "2026-11-28"
   },
@@ -664,7 +748,9 @@
    },
    "favorite": "LSU",
    "fav_pregame": 0.845,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401856758",
    "date": "2026-11-28"
   },
@@ -675,7 +761,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.59,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401862843",
    "date": "2026-11-28"
   },
@@ -686,9 +774,9 @@
    },
    "favorite": "NAVY",
    "fav_pregame": 0.885,
-   "entered": [
-    "late"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401862842",
    "date": "2026-11-28"
   },
@@ -699,7 +787,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.635,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401862841",
    "date": "2026-11-28"
   },
@@ -710,9 +800,9 @@
    },
    "favorite": "USF",
    "fav_pregame": 0.705,
-   "entered": [
-    "late"
-   ],
+   "entered": {
+    "old": 1
+   },
    "espn_id": "401862839",
    "date": "2026-11-28"
   },
@@ -723,7 +813,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.575,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401862837",
    "date": "2026-11-28"
   },
@@ -734,7 +826,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.615,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401866475",
    "date": "2026-11-28"
   },
@@ -745,7 +839,9 @@
    },
    "favorite": "",
    "fav_pregame": 0.595,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401866474",
    "date": "2026-11-28"
   },
@@ -756,7 +852,9 @@
    },
    "favorite": "OSU",
    "fav_pregame": 0.785,
-   "entered": [],
+   "entered": {
+    "old": 0
+   },
    "espn_id": "401858540",
    "date": "2026-11-28"
   }
@@ -783,7 +881,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 17.68,
-   "closed_at": "2026-11-18T03:25:24+00:00"
+   "closed_at": "2026-11-18T03:25:24+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV20CLEMDUKE",
@@ -805,7 +905,9 @@
    "won": false,
    "payout": 0.0,
    "pnl": -32.81,
-   "closed_at": "2026-11-21T04:06:08+00:00"
+   "closed_at": "2026-11-21T04:06:08+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV21UNTTULN",
@@ -827,7 +929,9 @@
    "won": false,
    "payout": 0.0,
    "pnl": -28.87,
-   "closed_at": "2026-11-21T20:14:42+00:00"
+   "closed_at": "2026-11-21T20:14:42+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV21VANFLA",
@@ -849,7 +953,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 16.21,
-   "closed_at": "2026-11-21T20:32:52+00:00"
+   "closed_at": "2026-11-21T20:32:52+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV21MOSUJVST",
@@ -871,7 +977,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 20.14,
-   "closed_at": "2026-11-21T22:15:55+00:00"
+   "closed_at": "2026-11-21T22:15:55+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV21CHARTLSA",
@@ -893,7 +1001,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 10.39,
-   "closed_at": "2026-11-21T22:29:03+00:00"
+   "closed_at": "2026-11-21T22:29:03+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV21ULMAPP",
@@ -915,7 +1025,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 15.23,
-   "closed_at": "2026-11-21T22:37:38+00:00"
+   "closed_at": "2026-11-21T22:37:38+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV21NCSTFSU",
@@ -937,7 +1049,9 @@
    "won": false,
    "payout": 0.0,
    "pnl": -31.34,
-   "closed_at": "2026-11-22T00:00:24+00:00"
+   "closed_at": "2026-11-22T00:00:24+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV21RUTGPSU",
@@ -959,7 +1073,9 @@
    "won": false,
    "payout": 0.0,
    "pnl": -36.23,
-   "closed_at": "2026-11-22T00:14:01+00:00"
+   "closed_at": "2026-11-22T00:14:01+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV21INDWASH",
@@ -981,7 +1097,9 @@
    "won": false,
    "payout": 0.0,
    "pnl": -28.87,
-   "closed_at": "2026-11-22T00:14:32+00:00"
+   "closed_at": "2026-11-22T00:14:32+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV21TXAMOKLA",
@@ -1003,7 +1121,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 23.12,
-   "closed_at": "2026-11-22T00:16:03+00:00"
+   "closed_at": "2026-11-22T00:16:03+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV21WSUTXST",
@@ -1025,7 +1145,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 15.23,
-   "closed_at": "2026-11-22T02:20:53+00:00"
+   "closed_at": "2026-11-22T02:20:53+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV21MDUSC",
@@ -1047,7 +1169,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 12.32,
-   "closed_at": "2026-11-22T02:35:59+00:00"
+   "closed_at": "2026-11-22T02:35:59+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV21VTMIA",
@@ -1069,7 +1193,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 10.88,
-   "closed_at": "2026-11-22T03:33:22+00:00"
+   "closed_at": "2026-11-22T03:33:22+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV21ARIZKSU",
@@ -1091,7 +1217,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 19.65,
-   "closed_at": "2026-11-22T04:06:20+00:00"
+   "closed_at": "2026-11-22T04:06:20+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV21UTAHTCU",
@@ -1113,7 +1241,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 19.65,
-   "closed_at": "2026-11-22T05:56:26+00:00"
+   "closed_at": "2026-11-22T05:56:26+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV21SDSUBSU",
@@ -1135,7 +1265,9 @@
    "won": false,
    "payout": 0.0,
    "pnl": -38.16,
-   "closed_at": "2026-11-22T06:10:32+00:00"
+   "closed_at": "2026-11-22T06:10:32+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV21USUORST",
@@ -1157,7 +1289,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 22.13,
-   "closed_at": "2026-11-22T07:03:50+00:00"
+   "closed_at": "2026-11-22T07:03:50+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV26TCUTTU",
@@ -1179,7 +1313,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 16.21,
-   "closed_at": "2026-11-27T04:30:08+00:00"
+   "closed_at": "2026-11-27T04:30:08+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV27BUFFAKR",
@@ -1201,7 +1337,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 23.12,
-   "closed_at": "2026-11-27T20:02:17+00:00"
+   "closed_at": "2026-11-27T20:02:17+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV27MSSTMISS",
@@ -1223,7 +1361,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 13.77,
-   "closed_at": "2026-11-27T20:25:53+00:00"
+   "closed_at": "2026-11-27T20:25:53+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV27TEMMEM",
@@ -1245,7 +1385,9 @@
    "won": false,
    "payout": 0.0,
    "pnl": -31.83,
-   "closed_at": "2026-11-27T23:54:54+00:00"
+   "closed_at": "2026-11-27T23:54:54+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV27AFAUNM",
@@ -1267,7 +1409,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 21.63,
-   "closed_at": "2026-11-28T00:54:38+00:00"
+   "closed_at": "2026-11-28T00:54:38+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV28NAVYCHAR",
@@ -1289,7 +1433,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 13.77,
-   "closed_at": "2026-11-28T20:00:35+00:00"
+   "closed_at": "2026-11-28T20:00:35+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV28LIBMOSU",
@@ -1311,7 +1457,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 12.32,
-   "closed_at": "2026-11-28T22:21:39+00:00"
+   "closed_at": "2026-11-28T22:21:39+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV28SCARCLEM",
@@ -1333,7 +1481,9 @@
    "won": false,
    "payout": 0.0,
    "pnl": -26.88,
-   "closed_at": "2026-11-28T23:45:45+00:00"
+   "closed_at": "2026-11-28T23:45:45+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV28DUKEWAKE",
@@ -1355,7 +1505,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 14.26,
-   "closed_at": "2026-11-28T23:51:48+00:00"
+   "closed_at": "2026-11-28T23:51:48+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV28TULNUSF",
@@ -1377,7 +1529,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 22.62,
-   "closed_at": "2026-11-28T23:58:23+00:00"
+   "closed_at": "2026-11-28T23:58:23+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV28PSUMD",
@@ -1399,7 +1553,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 19.65,
-   "closed_at": "2026-11-28T23:59:24+00:00"
+   "closed_at": "2026-11-28T23:59:24+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV28SMUSTAN",
@@ -1421,7 +1577,9 @@
    "won": false,
    "payout": 0.0,
    "pnl": -28.87,
-   "closed_at": "2026-11-29T00:02:26+00:00"
+   "closed_at": "2026-11-29T00:02:26+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV28BSUCSU",
@@ -1443,7 +1601,9 @@
    "won": true,
    "payout": 50.0,
    "pnl": 10.88,
-   "closed_at": "2026-11-29T02:35:30+00:00"
+   "closed_at": "2026-11-29T02:35:30+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV28PITTCAL",
@@ -1465,7 +1625,9 @@
    "won": false,
    "payout": 0.0,
    "pnl": -29.86,
-   "closed_at": "2026-11-29T04:01:24+00:00"
+   "closed_at": "2026-11-29T04:01:24+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV28AUBALA",
@@ -1487,7 +1649,9 @@
    "won": false,
    "payout": 0.0,
    "pnl": -33.3,
-   "closed_at": "2026-11-29T04:17:27+00:00"
+   "closed_at": "2026-11-29T04:17:27+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV28WASHORE",
@@ -1509,7 +1673,9 @@
    "won": false,
    "payout": 0.0,
    "pnl": -34.28,
-   "closed_at": "2026-11-29T04:29:30+00:00"
+   "closed_at": "2026-11-29T04:29:30+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV28TXSTUSU",
@@ -1531,7 +1697,9 @@
    "won": false,
    "payout": 0.0,
    "pnl": -28.87,
-   "closed_at": "2026-11-29T06:31:47+00:00"
+   "closed_at": "2026-11-29T06:31:47+00:00",
+   "variant": "old",
+   "lot": 1
   },
   {
    "event": "KXNCAAFGAME-26NOV28SACHAW",
@@ -1553,7 +1721,10 @@
    "won": true,
    "payout": 50.0,
    "pnl": 15.23,
-   "closed_at": "2026-11-29T07:18:23+00:00"
+   "closed_at": "2026-11-29T07:18:23+00:00",
+   "variant": "old",
+   "lot": 1
   }
- ]
+ ],
+ "version": 2
 }
