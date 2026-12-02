@@ -172,8 +172,8 @@
   },
   "KXNBAGAME-26DEC01MINPOR": {
    "pregame": {
-    "POR": 0.56,
-    "MIN": 0.44
+    "POR": 0.57,
+    "MIN": 0.43
    },
    "favorite": null,
    "fav_pregame": null,
@@ -183,8 +183,8 @@
   },
   "KXNBAGAME-26DEC01TORHOU": {
    "pregame": {
-    "TOR": 0.33,
-    "HOU": 0.67
+    "TOR": 0.345,
+    "HOU": 0.655
    },
    "favorite": null,
    "fav_pregame": null,
@@ -194,8 +194,8 @@
   },
   "KXNBAGAME-26DEC01UTAGSW": {
    "pregame": {
-    "UTA": 0.365,
-    "GSW": 0.64
+    "UTA": 0.37,
+    "GSW": 0.635
    },
    "favorite": null,
    "fav_pregame": null,
@@ -216,11 +216,11 @@
   },
   "KXNBAGAME-26DEC01ATLMIA": {
    "pregame": {
-    "MIA": 0.605,
-    "ATL": 0.395
+    "MIA": 0.595,
+    "ATL": 0.405
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.595,
    "entered": {},
    "espn_id": "401910070",
    "date": "2026-12-01"
@@ -228,38 +228,82 @@
   "KXNBAGAME-26DEC01MEMPHI": {
    "pregame": {
     "PHI": 0.615,
-    "MEM": 0.385
+    "MEM": 0.395
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.615,
    "entered": {},
    "espn_id": "401910069",
    "date": "2026-12-01"
   },
   "KXNBAGAME-26DEC01NYKCHI": {
    "pregame": {
-    "NYK": 0.735,
-    "CHI": 0.265
+    "NYK": 0.745,
+    "CHI": 0.255
    },
-   "favorite": null,
-   "fav_pregame": null,
-   "entered": {},
+   "favorite": "NYK",
+   "fav_pregame": 0.745,
+   "entered": {
+    "A": 1,
+    "D": 1
+   },
    "espn_id": "401910071",
    "date": "2026-12-01"
   },
   "KXNBAGAME-26DEC01INDCLE": {
    "pregame": {
-    "IND": 0.415,
-    "CLE": 0.585
+    "IND": 0.465,
+    "CLE": 0.535
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.535,
    "entered": {},
    "espn_id": "401910068",
    "date": "2026-12-01"
   }
  },
- "open": [],
+ "open": [
+  {
+   "event": "KXNBAGAME-26DEC01NYKCHI",
+   "ticker": "KXNBAGAME-26DEC01NYKCHI-NYK",
+   "date": "2026-12-01",
+   "espn_id": "401910071",
+   "team": "NYK",
+   "opponent": "CHI",
+   "variant": "A",
+   "lot": 1,
+   "bucket": "early",
+   "pregame": 0.745,
+   "entry": 0.58,
+   "contracts": 50,
+   "fee": 0.86,
+   "cost": 29.86,
+   "period": 1,
+   "clock": "2:25",
+   "score": "NYK 20-29 CHI",
+   "opened_at": "2026-12-02T01:33:48+00:00"
+  },
+  {
+   "event": "KXNBAGAME-26DEC01NYKCHI",
+   "ticker": "KXNBAGAME-26DEC01NYKCHI-NYK",
+   "date": "2026-12-01",
+   "espn_id": "401910071",
+   "team": "NYK",
+   "opponent": "CHI",
+   "variant": "D",
+   "lot": 1,
+   "bucket": "early",
+   "pregame": 0.745,
+   "entry": 0.58,
+   "contracts": 50,
+   "fee": 0.86,
+   "cost": 29.86,
+   "period": 1,
+   "clock": "2:25",
+   "score": "NYK 20-29 CHI",
+   "opened_at": "2026-12-02T01:33:48+00:00"
+  }
+ ],
  "closed": [
   {
    "event": "KXNBAGAME-26NOV13NYKIND",
