@@ -260,6 +260,127 @@
    "entered": {},
    "espn_id": "401910068",
    "date": "2026-12-01"
+  },
+  "KXNBAGAME-26DEC02MINLAC": {
+   "pregame": {
+    "MIN": 0.63,
+    "LAC": 0.38
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910084",
+   "date": "2026-12-02"
+  },
+  "KXNBAGAME-26DEC02SACPHX": {
+   "pregame": {
+    "SAC": 0.245,
+    "PHX": 0.755
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910083",
+   "date": "2026-12-02"
+  },
+  "KXNBAGAME-26DEC02TORSAS": {
+   "pregame": {
+    "TOR": 0.135,
+    "SAS": 0.87
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910088",
+   "date": "2026-12-02"
+  },
+  "KXNBAGAME-26DEC02NYKMIL": {
+   "pregame": {
+    "NYK": 0.725,
+    "MIL": 0.275
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910080",
+   "date": "2026-12-02"
+  },
+  "KXNBAGAME-26DEC02INDATL": {
+   "pregame": {
+    "IND": 0.315,
+    "ATL": 0.685
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910085",
+   "date": "2026-12-02"
+  },
+  "KXNBAGAME-26DEC02BKNOKC": {
+   "pregame": {
+    "OKC": 0.815,
+    "BKN": 0.185
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910082",
+   "date": "2026-12-02"
+  },
+  "KXNBAGAME-26DEC02LALNOP": {
+   "pregame": {
+    "NOP": 0.25,
+    "LAL": 0.75
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910081",
+   "date": "2026-12-02"
+  },
+  "KXNBAGAME-26DEC02CHABOS": {
+   "pregame": {
+    "CHA": 0.165,
+    "BOS": 0.835
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910078",
+   "date": "2026-12-02"
+  },
+  "KXNBAGAME-26DEC02DENPHI": {
+   "pregame": {
+    "PHI": 0.29,
+    "DEN": 0.715
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910077",
+   "date": "2026-12-02"
+  },
+  "KXNBAGAME-26DEC02MEMDET": {
+   "pregame": {
+    "MEM": 0.41,
+    "DET": 0.585
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910076",
+   "date": "2026-12-02"
+  },
+  "KXNBAGAME-26DEC02ORLDAL": {
+   "pregame": {
+    "ORL": 0.495,
+    "DAL": 0.505
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910079",
+   "date": "2026-12-02"
   }
  },
  "open": [],
