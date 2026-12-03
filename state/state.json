@@ -263,11 +263,11 @@
   },
   "KXNBAGAME-26DEC02MINLAC": {
    "pregame": {
-    "MIN": 0.63,
-    "LAC": 0.38
+    "MIN": 0.615,
+    "LAC": 0.385
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.615,
    "entered": {},
    "espn_id": "401910084",
    "date": "2026-12-02"
@@ -275,43 +275,43 @@
   "KXNBAGAME-26DEC02SACPHX": {
    "pregame": {
     "SAC": 0.245,
-    "PHX": 0.755
+    "PHX": 0.75
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "PHX",
+   "fav_pregame": 0.75,
    "entered": {},
    "espn_id": "401910083",
    "date": "2026-12-02"
   },
   "KXNBAGAME-26DEC02TORSAS": {
    "pregame": {
-    "TOR": 0.135,
-    "SAS": 0.87
+    "TOR": 0.115,
+    "SAS": 0.885
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "SAS",
+   "fav_pregame": 0.885,
    "entered": {},
    "espn_id": "401910088",
    "date": "2026-12-02"
   },
   "KXNBAGAME-26DEC02NYKMIL": {
    "pregame": {
-    "NYK": 0.725,
-    "MIL": 0.275
+    "NYK": 0.655,
+    "MIL": 0.345
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.655,
    "entered": {},
    "espn_id": "401910080",
    "date": "2026-12-02"
   },
   "KXNBAGAME-26DEC02INDATL": {
    "pregame": {
-    "IND": 0.315,
-    "ATL": 0.685
+    "IND": 0.325,
+    "ATL": 0.675
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.675,
    "entered": {},
    "espn_id": "401910085",
    "date": "2026-12-02"
@@ -321,63 +321,70 @@
     "OKC": 0.815,
     "BKN": 0.185
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "OKC",
+   "fav_pregame": 0.815,
    "entered": {},
    "espn_id": "401910082",
    "date": "2026-12-02"
   },
   "KXNBAGAME-26DEC02LALNOP": {
    "pregame": {
-    "NOP": 0.25,
-    "LAL": 0.75
+    "NOP": 0.245,
+    "LAL": 0.755
    },
-   "favorite": null,
-   "fav_pregame": null,
-   "entered": {},
+   "favorite": "LAL",
+   "fav_pregame": 0.755,
+   "entered": {
+    "A": 1,
+    "C": 1,
+    "D": 1
+   },
    "espn_id": "401910081",
    "date": "2026-12-02"
   },
   "KXNBAGAME-26DEC02CHABOS": {
    "pregame": {
-    "CHA": 0.165,
-    "BOS": 0.835
+    "CHA": 0.175,
+    "BOS": 0.825
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "BOS",
+   "fav_pregame": 0.825,
    "entered": {},
    "espn_id": "401910078",
    "date": "2026-12-02"
   },
   "KXNBAGAME-26DEC02DENPHI": {
    "pregame": {
-    "PHI": 0.29,
+    "PHI": 0.285,
     "DEN": 0.715
    },
-   "favorite": null,
-   "fav_pregame": null,
-   "entered": {},
+   "favorite": "DEN",
+   "fav_pregame": 0.715,
+   "entered": {
+    "A": 1,
+    "D": 1
+   },
    "espn_id": "401910077",
    "date": "2026-12-02"
   },
   "KXNBAGAME-26DEC02MEMDET": {
    "pregame": {
-    "MEM": 0.41,
-    "DET": 0.585
+    "MEM": 0.385,
+    "DET": 0.615
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.615,
    "entered": {},
    "espn_id": "401910076",
    "date": "2026-12-02"
   },
   "KXNBAGAME-26DEC02ORLDAL": {
    "pregame": {
-    "ORL": 0.495,
-    "DAL": 0.505
+    "ORL": 0.475,
+    "DAL": 0.525
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.525,
    "entered": {},
    "espn_id": "401910079",
    "date": "2026-12-02"
@@ -1298,6 +1305,126 @@
    "payout": 0.0,
    "pnl": -29.86,
    "closed_at": "2026-12-02T03:31:21+00:00"
+  },
+  {
+   "event": "KXNBAGAME-26DEC02DENPHI",
+   "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
+   "date": "2026-12-02",
+   "espn_id": "401910077",
+   "team": "DEN",
+   "opponent": "PHI",
+   "variant": "A",
+   "lot": 1,
+   "bucket": "early",
+   "pregame": 0.715,
+   "entry": 0.56,
+   "contracts": 50,
+   "fee": 0.87,
+   "cost": 28.87,
+   "period": 1,
+   "clock": "16.1",
+   "score": "DEN 27-34 PHI",
+   "opened_at": "2026-12-03T00:34:38+00:00",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -28.87,
+   "closed_at": "2026-12-03T02:19:24+00:00"
+  },
+  {
+   "event": "KXNBAGAME-26DEC02DENPHI",
+   "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
+   "date": "2026-12-02",
+   "espn_id": "401910077",
+   "team": "DEN",
+   "opponent": "PHI",
+   "variant": "D",
+   "lot": 1,
+   "bucket": "early",
+   "pregame": 0.715,
+   "entry": 0.56,
+   "contracts": 50,
+   "fee": 0.87,
+   "cost": 28.87,
+   "period": 1,
+   "clock": "16.1",
+   "score": "DEN 27-34 PHI",
+   "opened_at": "2026-12-03T00:34:38+00:00",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -28.87,
+   "closed_at": "2026-12-03T02:19:24+00:00"
+  },
+  {
+   "event": "KXNBAGAME-26DEC02LALNOP",
+   "ticker": "KXNBAGAME-26DEC02LALNOP-LAL",
+   "date": "2026-12-02",
+   "espn_id": "401910081",
+   "team": "LAL",
+   "opponent": "NOP",
+   "variant": "A",
+   "lot": 1,
+   "bucket": "early",
+   "pregame": 0.755,
+   "entry": 0.6,
+   "contracts": 50,
+   "fee": 0.84,
+   "cost": 30.84,
+   "period": 1,
+   "clock": "8:14",
+   "score": "LAL 4-13 NOP",
+   "opened_at": "2026-12-03T01:17:14+00:00",
+   "won": true,
+   "payout": 50.0,
+   "pnl": 19.16,
+   "closed_at": "2026-12-03T03:31:35+00:00"
+  },
+  {
+   "event": "KXNBAGAME-26DEC02LALNOP",
+   "ticker": "KXNBAGAME-26DEC02LALNOP-LAL",
+   "date": "2026-12-02",
+   "espn_id": "401910081",
+   "team": "LAL",
+   "opponent": "NOP",
+   "variant": "C",
+   "lot": 1,
+   "bucket": "early",
+   "pregame": 0.755,
+   "entry": 0.6,
+   "contracts": 50,
+   "fee": 0.84,
+   "cost": 30.84,
+   "period": 1,
+   "clock": "8:14",
+   "score": "LAL 4-13 NOP",
+   "opened_at": "2026-12-03T01:17:14+00:00",
+   "won": true,
+   "payout": 50.0,
+   "pnl": 19.16,
+   "closed_at": "2026-12-03T03:31:35+00:00"
+  },
+  {
+   "event": "KXNBAGAME-26DEC02LALNOP",
+   "ticker": "KXNBAGAME-26DEC02LALNOP-LAL",
+   "date": "2026-12-02",
+   "espn_id": "401910081",
+   "team": "LAL",
+   "opponent": "NOP",
+   "variant": "D",
+   "lot": 1,
+   "bucket": "early",
+   "pregame": 0.755,
+   "entry": 0.6,
+   "contracts": 50,
+   "fee": 0.84,
+   "cost": 30.84,
+   "period": 1,
+   "clock": "8:14",
+   "score": "LAL 4-13 NOP",
+   "opened_at": "2026-12-03T01:17:14+00:00",
+   "won": true,
+   "payout": 50.0,
+   "pnl": 19.16,
+   "closed_at": "2026-12-03T03:31:35+00:00"
   }
  ],
  "last_summary": "Sun Nov 15",
