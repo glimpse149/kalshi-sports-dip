@@ -428,6 +428,28 @@
    },
    "espn_id": "401910086",
    "date": "2026-12-03"
+  },
+  "KXNBAGAME-26DEC04SASDAL": {
+   "pregame": {
+    "SAS": 0.745,
+    "DAL": 0.255
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401909451",
+   "date": "2026-12-04"
+  },
+  "KXNBAGAME-26DEC04PHIATL": {
+   "pregame": {
+    "PHI": 0.515,
+    "ATL": 0.485
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401909450",
+   "date": "2026-12-04"
   }
  },
  "open": [],
