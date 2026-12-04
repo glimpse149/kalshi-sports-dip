@@ -857,6 +857,61 @@
    },
    "espn_id": "401858540",
    "date": "2026-11-28"
+  },
+  "KXNCAAFGAME-26DEC04NDSUUNM": {
+   "pregame": {
+    "UNM": 0.765,
+    "NDSU": 0.245
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401874049",
+   "date": "2026-12-04"
+  },
+  "KXNCAAFGAME-26DEC04JVSTLIB": {
+   "pregame": {
+    "LIB": 0.815,
+    "JXST": 0.185
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401869535",
+   "date": "2026-12-04"
+  },
+  "KXNCAAFGAME-26DEC04LTGASO": {
+   "pregame": {
+    "LT": 0.385,
+    "GASO": 0.615
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401869546",
+   "date": "2026-12-04"
+  },
+  "KXNCAAFGAME-26DEC04UTAHTTU": {
+   "pregame": {
+    "UTA": 0.525,
+    "TTU": 0.465
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401869533",
+   "date": "2026-12-04"
+  },
+  "KXNCAAFGAME-26DEC04SDSUBSU": {
+   "pregame": {
+    "SDSU": 0.125,
+    "BOIS": 0.875
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401869542",
+   "date": "2026-12-04"
   }
  },
  "open": [],
