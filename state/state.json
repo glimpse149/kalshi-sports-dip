@@ -388,9 +388,86 @@
    "entered": {},
    "espn_id": "401910079",
    "date": "2026-12-02"
+  },
+  "KXNBAGAME-26DEC03UTAPOR": {
+   "pregame": {
+    "UTA": 0.215,
+    "POR": 0.785
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401910089",
+   "date": "2026-12-03"
+  },
+  "KXNBAGAME-26DEC03CLECHI": {
+   "pregame": {
+    "CLE": 0.625,
+    "CHI": 0.375
+   },
+   "favorite": "",
+   "fav_pregame": 0.625,
+   "entered": {},
+   "espn_id": "401910087",
+   "date": "2026-12-03"
+  },
+  "KXNBAGAME-26DEC03WASMIA": {
+   "pregame": {
+    "WAS": 0.225,
+    "MIA": 0.775
+   },
+   "favorite": "MIA",
+   "fav_pregame": 0.775,
+   "entered": {
+    "A": 1,
+    "D": 1
+   },
+   "espn_id": "401910086",
+   "date": "2026-12-03"
   }
  },
- "open": [],
+ "open": [
+  {
+   "event": "KXNBAGAME-26DEC03WASMIA",
+   "ticker": "KXNBAGAME-26DEC03WASMIA-MIA",
+   "date": "2026-12-03",
+   "espn_id": "401910086",
+   "team": "MIA",
+   "opponent": "WAS",
+   "variant": "A",
+   "lot": 1,
+   "bucket": "early",
+   "pregame": 0.775,
+   "entry": 0.62,
+   "contracts": 50,
+   "fee": 0.83,
+   "cost": 31.83,
+   "period": 1,
+   "clock": "5:55",
+   "score": "MIA 10-15 WAS",
+   "opened_at": "2026-12-04T00:52:46+00:00"
+  },
+  {
+   "event": "KXNBAGAME-26DEC03WASMIA",
+   "ticker": "KXNBAGAME-26DEC03WASMIA-MIA",
+   "date": "2026-12-03",
+   "espn_id": "401910086",
+   "team": "MIA",
+   "opponent": "WAS",
+   "variant": "D",
+   "lot": 1,
+   "bucket": "early",
+   "pregame": 0.775,
+   "entry": 0.62,
+   "contracts": 50,
+   "fee": 0.83,
+   "cost": 31.83,
+   "period": 1,
+   "clock": "5:55",
+   "score": "MIA 10-15 WAS",
+   "opened_at": "2026-12-04T00:52:46+00:00"
+  }
+ ],
  "closed": [
   {
    "event": "KXNBAGAME-26NOV13NYKIND",
