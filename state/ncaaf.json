@@ -912,6 +912,61 @@
    "entered": {},
    "espn_id": "401869542",
    "date": "2026-12-04"
+  },
+  "KXNCAAFGAME-26DEC05INDUCLA": {
+   "pregame": {
+    "UCLA": 0.145,
+    "IU": 0.855
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401869534",
+   "date": "2026-12-05"
+  },
+  "KXNCAAFGAME-26DEC05UNTUTSA": {
+   "pregame": {
+    "UTSA": 0.645,
+    "UNT": 0.365
+   },
+   "favorite": null,
+   "fav_pregame": null,
+   "entered": {},
+   "espn_id": "401869532",
+   "date": "2026-12-05"
+  },
+  "KXNCAAFGAME-26DEC05TEXUGA": {
+   "pregame": {
+    "UGA": 0.725,
+    "TEX": 0.285
+   },
+   "favorite": "UGA",
+   "fav_pregame": 0.725,
+   "entered": {},
+   "espn_id": "401869545",
+   "date": "2026-12-05"
+  },
+  "KXNCAAFGAME-26DEC05TOLBUFF": {
+   "pregame": {
+    "TOL": 0.735,
+    "BUFF": 0.265
+   },
+   "favorite": "TOL",
+   "fav_pregame": 0.735,
+   "entered": {},
+   "espn_id": "401869536",
+   "date": "2026-12-05"
+  },
+  "KXNCAAFGAME-26DEC05WAKEMIA": {
+   "pregame": {
+    "WAKE": 0.395,
+    "MIA": 0.605
+   },
+   "favorite": "",
+   "fav_pregame": 0.605,
+   "entered": {},
+   "espn_id": "401858318",
+   "date": "2026-12-05"
   }
  },
  "open": [],
