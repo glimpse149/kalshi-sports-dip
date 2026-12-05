@@ -860,11 +860,11 @@
   },
   "KXNCAAFGAME-26DEC04NDSUUNM": {
    "pregame": {
-    "UNM": 0.765,
+    "UNM": 0.755,
     "NDSU": 0.245
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "UNM",
+   "fav_pregame": 0.755,
    "entered": {},
    "espn_id": "401874049",
    "date": "2026-12-04"
@@ -874,8 +874,8 @@
     "LIB": 0.815,
     "JXST": 0.185
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "LIB",
+   "fav_pregame": 0.815,
    "entered": {},
    "espn_id": "401869535",
    "date": "2026-12-04"
@@ -885,30 +885,30 @@
     "LT": 0.385,
     "GASO": 0.615
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.615,
    "entered": {},
    "espn_id": "401869546",
    "date": "2026-12-04"
   },
   "KXNCAAFGAME-26DEC04UTAHTTU": {
    "pregame": {
-    "UTA": 0.525,
-    "TTU": 0.465
+    "UTA": 0.515,
+    "TTU": 0.485
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.515,
    "entered": {},
    "espn_id": "401869533",
    "date": "2026-12-04"
   },
   "KXNCAAFGAME-26DEC04SDSUBSU": {
    "pregame": {
-    "SDSU": 0.125,
-    "BOIS": 0.875
+    "SDSU": 0.135,
+    "BOIS": 0.865
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "BOIS",
+   "fav_pregame": 0.865,
    "entered": {},
    "espn_id": "401869542",
    "date": "2026-12-04"
