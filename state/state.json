@@ -442,11 +442,11 @@
   },
   "KXNBAGAME-26DEC04PHIATL": {
    "pregame": {
-    "PHI": 0.515,
-    "ATL": 0.485
+    "PHI": 0.525,
+    "ATL": 0.475
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.525,
    "entered": {},
    "espn_id": "401909450",
    "date": "2026-12-04"
