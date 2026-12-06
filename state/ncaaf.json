@@ -915,22 +915,25 @@
   },
   "KXNCAAFGAME-26DEC05INDUCLA": {
    "pregame": {
-    "UCLA": 0.145,
-    "IU": 0.855
+    "UCLA": 0.175,
+    "IU": 0.825
    },
-   "favorite": null,
-   "fav_pregame": null,
-   "entered": {},
+   "favorite": "IU",
+   "fav_pregame": 0.825,
+   "entered": {
+    "A": 1,
+    "D": 1
+   },
    "espn_id": "401869534",
    "date": "2026-12-05"
   },
   "KXNCAAFGAME-26DEC05UNTUTSA": {
    "pregame": {
-    "UTSA": 0.645,
-    "UNT": 0.365
+    "UTSA": 0.655,
+    "UNT": 0.345
    },
-   "favorite": null,
-   "fav_pregame": null,
+   "favorite": "",
+   "fav_pregame": 0.655,
    "entered": {},
    "espn_id": "401869532",
    "date": "2026-12-05"
@@ -969,7 +972,48 @@
    "date": "2026-12-05"
   }
  },
- "open": [],
+ "open": [
+  {
+   "event": "KXNCAAFGAME-26DEC05INDUCLA",
+   "ticker": "KXNCAAFGAME-26DEC05INDUCLA-IND",
+   "date": "2026-12-05",
+   "espn_id": "401869534",
+   "team": "IU",
+   "opponent": "UCLA",
+   "variant": "A",
+   "lot": 1,
+   "bucket": "early",
+   "pregame": 0.825,
+   "entry": 0.67,
+   "contracts": 50,
+   "fee": 0.78,
+   "cost": 34.28,
+   "period": 1,
+   "clock": "0:05",
+   "score": "IU 3-7 UCLA",
+   "opened_at": "2026-12-06T01:52:33+00:00"
+  },
+  {
+   "event": "KXNCAAFGAME-26DEC05INDUCLA",
+   "ticker": "KXNCAAFGAME-26DEC05INDUCLA-IND",
+   "date": "2026-12-05",
+   "espn_id": "401869534",
+   "team": "IU",
+   "opponent": "UCLA",
+   "variant": "D",
+   "lot": 1,
+   "bucket": "early",
+   "pregame": 0.825,
+   "entry": 0.67,
+   "contracts": 50,
+   "fee": 0.78,
+   "cost": 34.28,
+   "period": 1,
+   "clock": "0:05",
+   "score": "IU 3-7 UCLA",
+   "opened_at": "2026-12-06T01:52:33+00:00"
+  }
+ ],
  "closed": [
   {
    "event": "KXNCAAFGAME-26NOV17BALLOHIO",
