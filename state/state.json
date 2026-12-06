@@ -450,6 +450,28 @@
    "entered": {},
    "espn_id": "401909450",
    "date": "2026-12-04"
+  },
+  "KXNBAGAME-26DEC05MEMPOR": {
+   "pregame": {
+    "POR": 0.585,
+    "MEM": 0.415
+   },
+   "favorite": "",
+   "fav_pregame": 0.585,
+   "entered": {},
+   "espn_id": "401909453",
+   "date": "2026-12-05"
+  },
+  "KXNBAGAME-26DEC05BOSDET": {
+   "pregame": {
+    "DET": 0.385,
+    "BOS": 0.625
+   },
+   "favorite": "",
+   "fav_pregame": 0.625,
+   "entered": {},
+   "espn_id": "401909452",
+   "date": "2026-12-05"
   }
  },
  "open": [],
